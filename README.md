@@ -68,7 +68,7 @@ The analysis focuses on understanding business performance across different mark
 - Furniture recorded the lowest category profit margin at 6.94%.
 - Discounts showed a negative relationship with profit.
 
-## 📉 Visualizations
+
 ## 📉 Visualizations
 
 ### 1. Correlation Heatmap
@@ -102,21 +102,26 @@ Explore the complete collection in the [Visualizations folder](visualizations/).
 
 ## 📁 Project Structure
 
-```text
-Global-Superstore-EDA/
+HorizonTechX_Global-Superstore-EDA/
 │
 ├── Global_Superstore_EDA.ipynb
 ├── README.md
 ├── requirements.txt
 │
 ├── visualizations/
-│   ├── sales_vs_profit.png
-│   └── Other visualization images
+│   ├── correlation_heatmap.png
+│   ├── sales_profit_scatter.png
+│   ├── discount_profit_scatter.png
+│   ├── sales_by_category.png
+│   ├── sales_by_market.png
+│   ├── sales_by_segment.png
+│   ├── yearly_sales_profit.png
+│   ├── category_segment_heatmap.png
+│   └── shipping_duration_boxplot.png
 │
 └── report/
-    └── EDA_Report.pdf
-```
-
+    └── Global_Superstore_EDA_Final.pdf
+    
 ## 🚀 How to Run
 
 1. Open the Jupyter Notebook using Google Colab.
