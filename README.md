@@ -118,7 +118,7 @@ pip install -r requirements.txt
 ## 📄 Project Deliverables
 
 - [EDA Jupyter Notebook](Global_Superstore_EDA.ipynb)
-- [Complete EDA Report (PDF)](report/EDA_Report.pdf)
+- [Complete EDA Report (PDF)](report/Global_Superstore_EDA_Final.pdf)
 - [Project Visualizations](visualizations/)
 - [Python Dependencies](requirements.txt)
 
