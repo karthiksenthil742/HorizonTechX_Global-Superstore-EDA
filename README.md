@@ -69,18 +69,34 @@ The analysis focuses on understanding business performance across different mark
 - Discounts showed a negative relationship with profit.
 
 ## 📉 Visualizations
+## 📉 Visualizations
 
-The project includes visualizations to explore:
-- Sales and profit distributions.
-- Category and segment comparisons.
-- Sales and profit relationships.
-- Discount and profitability relationships.
-- Correlation between numerical variables.
-- Business performance trends.
+### 1. Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
 
-**Example visualization:**
+### 2. Sales vs Profit
+![Sales vs Profit](visualizations/sales_profit_scatter.png)
 
-![Sales vs Profit](visualizations/sales_vs_profit.png)
+### 3. Discount vs Profit
+![Discount vs Profit](visualizations/discount_profit_scatter.png)
+
+### 4. Sales by Category
+![Sales by Category](visualizations/sales_by_category.png)
+
+### 5. Sales by Market
+![Sales by Market](visualizations/sales_by_market.png)
+
+### 6. Sales by Customer Segment
+![Sales by Segment](visualizations/sales_by_segment.png)
+
+### 7. Year-wise Sales and Profit
+![Yearly Sales and Profit](visualizations/yearly_sales_profit.png)
+
+### 8. Category vs Customer Segment
+![Category Segment Heatmap](visualizations/category_segment_heatmap.png)
+
+### 9. Shipping Duration by Shipping Mode
+![Shipping Duration](visualizations/shipping_duration_boxplot.png)
 
 Explore the complete collection in the [Visualizations folder](visualizations/).
 
